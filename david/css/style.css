@@ -1,0 +1,655 @@
+/* =========================================
+   RESET OBRIGATÓRIO E CONFIGURAÇÕES GERAIS
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    background-color: #f1eee7;
+    /* Creme da marca */
+    color: #24332d;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   CABEÇALHO E MENU DE NAVEGAÇÃO
+   ========================================= */
+.site-header {
+    background-color: #0a1813;
+    /* Verde escuro */
+    border-bottom: 2px solid #d4b679;
+    /* Dourado */
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #f1eee7;
+}
+
+.brand-logo img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1px solid #d4b679;
+    object-fit: cover;
+}
+
+.brand-logo span {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #f1eee7;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding-bottom: 4px;
+}
+
+.nav-links a:hover,
+.nav-links a.ativo {
+    color: #d4b679;
+    border-bottom: 2px solid #d4b679;
+}
+
+/* =========================================
+   TÍTULOS, DIVISORES E BOTÕES
+   ========================================= */
+.section-tag {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #9e7f42;
+    /* Dourado escuro para leitura */
+    margin-bottom: 8px;
+}
+
+.light-tag {
+    color: #d4b679;
+}
+
+.section-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 34px;
+    color: #10251e;
+    margin-bottom: 12px;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.mini-divider {
+    width: 60px;
+    height: 2px;
+    background-color: #d4b679;
+    margin: 18px 0 22px 0;
+}
+
+.hero-divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.hero-divider span {
+    width: 55px;
+    height: 1px;
+    background-color: #d4b679;
+}
+
+.diamond {
+    width: 8px;
+    height: 8px;
+    background-color: #d4b679;
+    transform: rotate(45deg);
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 14px 28px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-gold {
+    background-color: #d4b679;
+    color: #0a1813;
+    border: 1px solid #d4b679;
+}
+
+.btn-gold:hover {
+    background-color: #e2c78e;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #f1eee7;
+    border: 1px solid #d4b679;
+}
+
+.btn-outline:hover {
+    background-color: #d4b679;
+    color: #0a1813;
+}
+
+/* Banner interno das páginas (Sobre, Cardápio, Galeria, Contato) */
+.page-banner {
+    background-color: #10251e;
+    color: #f1eee7;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 2px solid #d4b679;
+}
+
+.page-banner h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   PÁGINA INICIAL (index.html)
+   ========================================= */
+.hero-banner {
+    background-color: #10251e;
+    color: #f1eee7;
+    padding: 50px 20px;
+}
+
+.hero-frame {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 20px;
+    border: 1px solid #d4b679;
+    text-align: center;
+}
+
+.hero-logo {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px auto;
+    border-radius: 50%;
+    border: 2px solid #d4b679;
+    object-fit: cover;
+}
+
+.hero-slogan {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 42px;
+    max-width: 750px;
+    margin: 0 auto 16px auto;
+}
+
+.hero-subtitle {
+    max-width: 580px;
+    margin: 0 auto 30px auto;
+    font-size: 16px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Seção Apresentação da Marca */
+.brand-section {
+    padding: 80px 0;
+    background-color: #f1eee7;
+}
+
+.brand-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.brand-text {
+    width: 55%;
+}
+
+.brand-text p {
+    margin-bottom: 16px;
+}
+
+.link-gold {
+    display: inline-block;
+    margin-top: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #10251e;
+    border-bottom: 2px solid #d4b679;
+    padding-bottom: 3px;
+}
+
+.link-gold:hover {
+    color: #9e7f42;
+}
+
+.brand-highlight-box {
+    width: 40%;
+    background-color: #10251e;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.quote-frame {
+    border: 1px solid #d4b679;
+    padding: 35px 25px;
+    text-align: center;
+    color: #f1eee7;
+}
+
+.quote-text {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 20px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.quote-author {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #d4b679;
+}
+
+/* Seção Destaques (Cartões) */
+.highlights-section {
+    padding: 80px 0;
+    background-color: #f8f6f1;
+}
+
+.cards-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+}
+
+.highlight-card {
+    background-color: #ffffff;
+    border: 1px solid #d4b679;
+    border-radius: 6px;
+    padding: 28px 22px;
+    width: 260px;
+}
+
+.highlight-card:hover {
+    background-color: #fdfbf7;
+    border-color: #10251e;
+}
+
+.card-number {
+    display: block;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 22px;
+    font-weight: bold;
+    color: #9e7f42;
+    margin-bottom: 10px;
+}
+
+.highlight-card h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 20px;
+    color: #10251e;
+    margin-bottom: 10px;
+}
+
+/* Chamada para Ação (CTA) */
+.cta-section {
+    background-color: #10251e;
+    padding: 75px 0;
+    color: #f1eee7;
+}
+
+.cta-box {
+    border: 1px solid #d4b679;
+    padding: 50px 25px;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.cta-box h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.cta-box p {
+    max-width: 580px;
+    margin: 0 auto 28px auto;
+}
+
+/* =========================================
+   PÁGINA SOBRE (sobre.html)
+   ========================================= */
+.about-section {
+    padding: 80px 0;
+}
+
+.about-image {
+    width: 40%;
+}
+
+.about-image img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 3px solid #d4b679;
+    background-color: #10251e;
+}
+
+.mvv-section {
+    padding: 75px 0;
+    background-color: #f8f6f1;
+}
+
+/* =========================================
+   PÁGINA CARDÁPIO (cardapio.html)
+   ========================================= */
+.menu-section {
+    padding: 80px 0;
+}
+
+.menu-card {
+    width: 340px;
+    background-color: #ffffff;
+    border: 1px solid #d4b679;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.menu-card:hover {
+    border-color: #10251e;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    background-color: #10251e;
+}
+
+.menu-card-body {
+    padding: 22px;
+}
+
+.menu-card-body h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 21px;
+    color: #10251e;
+    margin-bottom: 8px;
+}
+
+.menu-price {
+    display: inline-block;
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 17px;
+    color: #9e7f42;
+}
+
+/* Tabela Semântica */
+.table-section {
+    padding: 70px 0 85px 0;
+    background-color: #f8f6f1;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 1px solid #10251e;
+}
+
+.menu-table thead {
+    background-color: #10251e;
+    color: #d4b679;
+}
+
+.menu-table th,
+.menu-table td {
+    padding: 15px 18px;
+    text-align: left;
+    border-bottom: 1px solid #cccccc;
+}
+
+.menu-table tbody tr:hover {
+    background-color: #f8f6f1;
+}
+
+.menu-table tfoot {
+    background-color: #0a1813;
+    color: #f1eee7;
+    font-weight: bold;
+}
+
+/* =========================================
+   PÁGINA GALERIA (galeria.html)
+   ========================================= */
+.gallery-section {
+    padding: 80px 0;
+}
+
+.gallery-item {
+    width: 260px;
+    background-color: #ffffff;
+    border: 1px solid #d4b679;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    background-color: #10251e;
+}
+
+.gallery-item p {
+    padding: 14px;
+    font-size: 14px;
+    color: #10251e;
+}
+
+.media-lists-section {
+    padding: 70px 0 85px 0;
+    background-color: #f8f6f1;
+}
+
+.media-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 35px;
+}
+
+.video-box {
+    width: 55%;
+}
+
+.video-box iframe {
+    width: 100%;
+    height: 315px;
+    border: 2px solid #d4b679;
+    border-radius: 6px;
+}
+
+.lists-box {
+    width: 42%;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #d4b679;
+    border-radius: 6px;
+}
+
+.lists-box h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #10251e;
+    margin: 14px 0 8px 0;
+}
+
+.lists-box ul,
+.lists-box ol {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.lists-box li {
+    margin-bottom: 6px;
+}
+
+/* =========================================
+   PÁGINA CONTATO (contato.html)
+   ========================================= */
+.contact-section {
+    padding: 80px 0;
+}
+
+.contact-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 35px;
+}
+
+.contact-info {
+    width: 35%;
+    background-color: #10251e;
+    color: #f1eee7;
+    padding: 30px 24px;
+    border: 1px solid #d4b679;
+    border-radius: 6px;
+}
+
+.contact-info h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #d4b679;
+    margin-bottom: 16px;
+}
+
+.contact-info p,
+.contact-info a {
+    display: block;
+    color: #f1eee7;
+    text-decoration: none;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.contact-info a:hover {
+    color: #d4b679;
+}
+
+.form-box {
+    width: 62%;
+    background-color: #ffffff;
+    padding: 32px;
+    border: 1px solid #d4b679;
+    border-radius: 6px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label,
+.form-group legend {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    color: #10251e;
+    margin-bottom: 6px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="file"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #bbbbbb;
+    border-radius: 4px;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 14px;
+}
+
+fieldset.form-group {
+    border: 1px solid #cccccc;
+    padding: 12px 15px;
+    border-radius: 4px;
+}
+
+.inline-option {
+    display: inline-flex;
+    align-items: center
+}
